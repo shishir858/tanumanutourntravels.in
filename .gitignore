@@ -1,0 +1,7 @@
+# Secrets
+includes/smtp_config.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
